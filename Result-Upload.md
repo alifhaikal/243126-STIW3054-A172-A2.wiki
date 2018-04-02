@@ -1,3 +1,1 @@
-Number of lines: 85
-Number of words: 841
-Number of characters: 4028
+![Result](https://github.com/alifhaikal/243126-STIW3054-A172-A2/blob/master/6.PNG)
