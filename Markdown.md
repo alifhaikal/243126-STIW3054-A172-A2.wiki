@@ -1,1 +1,3 @@
-Assignment 2 STIW3054 A172 - 243126
+Number of lines: 85
+Number of words: 841
+Number of characters: 4028
